@@ -3,7 +3,7 @@
 Forensic investigation of a suspected internal corporate data breach using **Autopsy 4.23.1 (`ewfexport`)**, cryptographic hash verification, and low-level **exFAT / FAT32** filesystem analysis on official **NIST CFReDS Data Leakage Case** removable media images (`rm#1.E01` and `rm#2.E01`).
 
 ## Deliverables
-- **[Unit4_Assignment1_Kartik Kumar.pdf](Unit4_Assignment1_Kartik%20Kumar.pdf)** — 5-page forensic investigation report including chain-of-custody verification, deleted file & lock-file attribution, quick-format recovery, file masquerading analysis, cross-media MD5 correlation, timeline, tool logs, and screenshots.
+- **[Unit4_Assignment1_Ujjwal Sharma.pdf](Unit4_Assignment1_Ujjwal_Sharma.pdf)** — 5-page forensic investigation report including chain-of-custody verification, deleted file & lock-file attribution, quick-format recovery, file masquerading analysis, cross-media MD5 correlation, timeline, tool logs, and screenshots.
 - **[screenshots/](screenshots/)** — High-resolution tool output and timeline figures (`fig1`–`fig4`).
 - **[evidence/](evidence/)** — Acquisition and hash verification logs (`hash_values.html`, `rm1_export.log`, `rm2_export.log`, `*.info`).
 
